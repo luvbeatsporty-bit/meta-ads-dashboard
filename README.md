@@ -2,39 +2,39 @@
 
 一个纯前端的 Meta 广告数据分析看板。它使用原生 HTML、CSS 和 JavaScript ES Module，不需要 React、Vue 或构建工具，并在同一网站内提供 B2B 获客分析与 B2C 电商分析两种模式。
 
-Live Demo: [访问在线演示](https://ads-dashboard-megan.netlify.app)
+在线演示：[访问在线演示](https://ads-dashboard-megan.netlify.app)
 
 ## 1. 项目是什么
 
 看板支持导入 Meta Ads Manager 导出的 CSV / XLSX 广告报表，并在浏览器本地计算 KPI、国家表现、Campaign 排名、风险诊断和 Lead 质量。B2B 模式关注 Lead、CPL 和有效 Lead；B2C 模式关注 Purchase、Meta Attributed GMV、ROAS、CPA、AOV 与电商转化漏斗。当前项目不连接广告平台 API，数据不会自动从 Meta 拉取。
 
-## Screenshots
+## 截图
 
-All screenshots below show real dashboard screens with an imported advertising report.
+以下截图均展示导入广告报表后的真实看板界面。
 
 ![Project Overview](docs/screenshots/01-project-overview.png)
 
-*Project overview — B2B dashboard with KPI cards, report import, shared filters and the B2B/B2C mode switch.*
+*项目总览 — B2B 看板，包含 KPI 卡片、报表导入、公共筛选器以及 B2B/B2C 模式切换。*
 
 ![Core Feature](docs/screenshots/02-core-feature.png)
 
-*Core feature — B2C dashboard with spend, purchases, Meta attributed GMV, ROAS, CPA and AOV.*
+*核心功能 — B2C 看板，展示花费、购买次数、Meta 归因 GMV、ROAS、CPA 和 AOV。*
 
 ![Data Analysis](docs/screenshots/03-data-analysis.png)
 
-*Data analysis — AI optimisation suggestions grouped by ROAS, CPA and purchase risk, with the core spend trend.*
+*数据分析 — 按 ROAS、CPA 和购买风险分组的 AI 优化建议，以及核心花费趋势。*
 
 ![Metrics Dashboard](docs/screenshots/04-metrics-dashboard.png)
 
-*Metrics dashboard — B2C risk distribution and country performance by spend, GMV, ROAS, CPA and Frequency.*
+*指标看板 — B2C 风险分布，以及按花费、GMV、ROAS、CPA 和 Frequency 划分的国家表现。*
 
 ![Interaction Demo](docs/screenshots/05-interaction-demo.png)
 
-*Interaction demo — B2C diagnostic rule settings for target ROAS, target CPA and risk thresholds.*
+*交互演示 — B2C 诊断规则设置，包括目标 ROAS、目标 CPA 和风险阈值。*
 
 ![Results Display](docs/screenshots/06-results-display.png)
 
-*Results display — conversion funnel from impressions to purchases, including LPV, ATC, checkout and purchase rates.*
+*结果展示 — 从展示到购买的转化漏斗，包括 LPV、ATC、结账和购买率。*
 
 ## 2. 本地项目路径
 
